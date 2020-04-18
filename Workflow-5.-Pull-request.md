@@ -1,11 +1,11 @@
-# Création de la merge request
+# Création de la pull request
 
-Sur l'interface Gitlab du projet, créer la merge request pour la branche vers la branche de livraison. Dans l'onglet "_Demandes de fusion_" de GitLab, il est possible de créer une nouvelle "merge request".
+Sur l'interface Github du projet, créer la pull request pour la branche vers la branche de livraison. Dans l'onglet "_Pull requests_" de Github, il est possible de créer une "new pull request"](https://github.com/velo-cite/cyclofichesV2-back/compare).
 
-1.  Dans "_Source branch_", sélectionner la branche feature
-2.  Dans "_Destination branch_", sélectionner la branche de la release
+1.  Dans "_compare_", sélectionner la branche feature
+2.  Dans "_base_", sélectionner la branche de la release
 
-Cliquer sur "_Compare branch and continue_", puis à la page suivante sur "_Submit demande de fusion_".
+Cliquer sur "_Create pull request_".
 
 > :bulb: Si le message du premier commit de la branche à fusionner a été correctement rédigé, le titre de la demande de fusion aura lui aussi une forme convenable.
 
@@ -13,7 +13,7 @@ La branche est désormais en étape de revue de code.
 
 # Application de labels
 
-Des labels sont mis à disposition afin d'illustrer le thème de la merge request.
+Des labels sont mis à disposition afin d'illustrer le thème de la pull request.
 
 On retrouve surtout :
 
@@ -23,7 +23,7 @@ On retrouve surtout :
 Mais aussi :
 
 *  A résoudre : appliqué par un.e membre quand il y a des suggestions apportées
-*  Approuvé : quand au moins un.e membre a validé la merge request
+*  Approuvé : quand au moins un.e membre a validé la pull request
 
 # Suivre la revue de code
 
@@ -46,17 +46,13 @@ La branche en cours de fusion sera alors mise à jour et les commentaires liés 
 
 Le développeur doit alors enlever le label "A résoudre" afin d'indiquer aux autres membres que les suggestions ont été prises en comptes.
 
-# Appliquer la merge request
+# Appliquer la pull request
 
 Pour effectuer le merge, il faut :
 * [x] que les commits soient fusionnés
 * [x] que au moins un.e membre ait approuvé la demande de fusion
 * [x] que la branche feature soit toujours à niveau par rapport à la branche release
 
-![image](uploads/dc85dddfd92e5dedbac13453e8eb2035/image.png)
-
-Dans GitLab, le bouton "_Merge_" sera ainsi cliquable.
-
-> :warning: Ne pas cocher la case "_Remove source branch_".
+Dans Github, le bouton "_Merge_" sera ainsi cliquable.
 
 Une fois le merge effectué, le commit correspondant à la feature sera accessible dans l'historique de la branche de la release.
