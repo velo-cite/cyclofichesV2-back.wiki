@@ -1,6 +1,6 @@
 # Contexte
 
-A delà de l'activité de développement, il est nécessaire de valider le code créé par les autres membres au travers de leurs Merge Request.
+A delà de l'activité de développement, il est nécessaire de valider le code créé par les autres membres au travers de leurs Pull Request.
 
 # Tests croisés
 
@@ -20,7 +20,7 @@ Une fois le serveur relancé, il s'agira de valider les tests d'acceptances lié
 
 # Revue de code
 
-Lors de l'ouverture d'une demande de fusion, le code est exposé dans l'onglet "_Merge Requests_" de GitLab.
+Lors de l'ouverture d'une demande de fusion, le code est exposé dans l'onglet "_Pull Requests_" de Github.
 
 Il est alors possible d'ajouter des commentaire et de proposer une modification au développeur qui a créé la demande de fusion.
 
@@ -44,6 +44,6 @@ Il est nécessaire d'approuver la demande de fusion une fois qu'un.e membre juge
 * [x] les tests croisés
 * [x] la revue de code
 
-Le membre approbateur pourra alors ajouter le label "Approuvé" sur la merge request.
+Le membre approbateur pourra alors ajouter le label "Approuvé" sur la pull request.
 
 Le développeur à l'origine de la demande de fusion pourra ainsi fusionner la branche feature avec la branche de la release.
